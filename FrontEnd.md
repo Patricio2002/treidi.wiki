@@ -21,9 +21,15 @@ El uso de Vue permitió trabajar primero con los componentes de la página y lue
 
 🏗️ Design
 Se buscó manejar el mismo diseño que el que se nos otorgó en los wireframes. Ya que Vue se basa en la filosofía del diseño por componentes, en un inicio se generaron las tarjetas, luego se buscó diseñar la cabecera y por último el pie de página, tras esto, esos diseños se unificaron en una sola vista para obtener de esta forma el diseño final.
-Diseño de una tarjeta:
 
+Diseño de una tarjeta:
 ---
+![tarjeta](https://github.com/Patricio2002/treidi/assets/83355996/d0ec71a6-280f-46e3-a5eb-2ad0371032a2)
+
+Encabezado:
+![encabezado](https://github.com/Patricio2002/treidi/assets/83355996/e1f3bc90-66bc-4d0a-84f5-95f321319581)
+
+
 
 ✅ Done Definition
 
