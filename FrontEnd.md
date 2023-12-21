@@ -27,9 +27,9 @@ Diseño de una tarjeta:
 
 ✅ Done Definition
 
-    Creación exitosa del contenedor de localstack.
+    Creación exitosa de la página.
     Inserción y consulta exitosa de productos a la base da datos.
 
-Test plan: Positive Tests: La pagina web tiene acceso a la base de datos. La consulta de productos regresa los datos esperados a la pagina web.
+Test plan: Positive Tests: La página web despliega de forma correcta los contenidos de la base de datos y mantiene un diseño agradable a la vista.
 
-Negative Tests: La pagina web no tiene acceso a la base de datos,causado por errores en la configuración de seguridad de CORS. La pagina web no recibe los datos de producto esperados.
+Negative Tests: La página web no despliega los productos de la base de datos o el diseño de la página se ve distorsionado.
